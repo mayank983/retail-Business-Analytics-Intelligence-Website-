@@ -1,0 +1,21 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,Product_ID,Product_Name,Category,Subcategory,Quantity,Sales,Cost,Profit,Discount,Region,State,City,Payment_Method,Customer_Segment
+ORD1001,2025-01-05,CUST1001,Aarav Sharma,PROD1001,Laptop,Electronics,Computing,1,55000,42000,13000,1200,North,Delhi,Delhi,UPI,High Value
+ORD1002,2025-01-12,CUST1002,Meera Nair,PROD1002,Smartphone,Electronics,Mobiles,2,49998,36000,13998,1200,South,Karnataka,Bengaluru,Card,High Value
+ORD1003,2025-01-18,CUST1003,Rahul Jain,PROD1003,Headphones,Electronics,Audio,3,10500,6600,3900,450,West,Maharashtra,Mumbai,UPI,Medium Value
+ORD1004,2025-02-03,CUST1004,Pooja Singh,PROD1004,T-Shirt,Clothing,Apparel,4,3196,1800,1396,150,North,Uttar Pradesh,Lucknow,Cash,Low Value
+ORD1005,2025-02-14,CUST1005,Vikram Shah,PROD1005,Jeans,Clothing,Denim,2,2998,1800,1198,300,West,Gujarat,Ahmedabad,Card,Medium Value
+ORD1006,2025-02-26,CUST1006,Sanya Verma,PROD1006,Rice,Grocery,Staples,12,720,480,240,50,North,Delhi,Delhi,UPI,Low Value
+ORD1007,2025-03-04,CUST1007,Nitin Rao,PROD1007,Cooking Oil,Grocery,Staples,6,840,630,210,60,South,Telangana,Hyderabad,Card,Medium Value
+ORD1008,2025-03-15,CUST1008,Divya Kapoor,PROD1008,Sofa,Furniture,Living Room,1,26000,18000,8000,900,North,Haryana,Gurugram,Card,High Value
+ORD1009,2025-03-22,CUST1009,Harsh Patel,PROD1009,Office Chair,Furniture,Furniture,2,10400,6000,4400,350,North,Punjab,Chandigarh,UPI,Medium Value
+ORD1010,2025-04-06,CUST1010,Ananya Iyer,PROD1010,Face Cream,Beauty,Skincare,5,2100,1100,1000,200,South,Kerala,Kochi,UPI,Medium Value
+ORD1011,2025-04-16,CUST1011,Arjun Das,PROD1011,Cricket Bat,Sports,Sports,2,4200,2400,1800,250,East,West Bengal,Kolkata,Cash,Low Value
+ORD1012,2025-04-28,CUST1012,Priyanka Gupta,PROD1012,Washing Machine,Home Appliances,Laundry,1,31000,22000,9000,1200,West,Maharashtra,Mumbai,Card,High Value
+ORD1013,2025-05-03,CUST1013,Rohit Malhotra,PROD1013,Refrigerator,Home Appliances,Appliances,1,36000,25000,11000,1500,North,Rajasthan,Jaipur,UPI,High Value
+ORD1014,2025-05-15,CUST1014,Shreya Sen,PROD1014,Television,Electronics,Display,1,39000,28000,11000,1000,East,West Bengal,Kolkata,UPI,Medium Value
+ORD1015,2025-05-29,CUST1015,Manav Joshi,PROD1001,Laptop,Electronics,Computing,1,55000,42000,13000,1200,South,Tamil Nadu,Chennai,Card,High Value
+ORD1016,2025-06-02,CUST1001,Aarav Sharma,PROD1002,Smartphone,Electronics,Mobiles,1,24999,18000,6999,500,North,Delhi,Delhi,UPI,High Value
+ORD1017,2025-06-11,CUST1002,Meera Nair,PROD1003,Headphones,Electronics,Audio,2,7000,4400,2600,300,South,Karnataka,Bengaluru,UPI,High Value
+ORD1018,2025-06-19,CUST1003,Rahul Jain,PROD1006,Rice,Grocery,Staples,20,1200,800,400,100,West,Maharashtra,Mumbai,Cash,Medium Value
+ORD1019,2025-06-25,CUST1004,Pooja Singh,PROD1005,Jeans,Clothing,Denim,3,4497,2700,1797,350,North,Uttar Pradesh,Lucknow,Card,Low Value
+ORD1020,2025-07-01,CUST1005,Vikram Shah,PROD1010,Face Cream,Beauty,Skincare,6,2520,1320,1200,240,West,Gujarat,Ahmedabad,UPI,Medium Value
